@@ -12,6 +12,6 @@ __pycache__/
 resume_cache.json
 uploads/*
 !uploads/.gitkeep
-
+sent_jobs_cache.json
 # OS/editor noise
 .DS_Store

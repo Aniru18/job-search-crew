@@ -150,7 +150,6 @@ def rank_jobs(jobs: List[Dict], resume_profile: Dict, top_n: int = TOP_N_JOBS) -
     if not keywords:
         # No signal to rank by -- return the first N as a safe fallback
         return {"jobs": jobs[:top_n], "note": None}
-
     scored = []
     for job in jobs:
         score = score_job(job, keywords)
